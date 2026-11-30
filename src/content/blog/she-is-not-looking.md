@@ -3,53 +3,52 @@ title: "She's Not Looking, Thanks (and the Statistics Agree)"
 date: 2026-11-30
 featuredImage: /images/dinner-for-one.png
 featuredImageAlt: "A content woman enjoying a candlelit 'dinner for one' at a café — a glass of wine, a good meal, and a serene, unbothered smile"
-summary: "I read the dating statistics on single women so that men everywhere wouldn't have to. A gentle, un-serious look at why 'not looking' turned out to be the happiest answer on the survey."
+summary: "A light, good-humoured look at the data showing most single women over 40 aren't looking to date — and why 'not looking' increasingly reads as a decision rather than a crisis."
 categories: ["Gathered Thoughts"]
 tags: ["dating", "statistics", "single-life", "humour"]
 seoTitle: "She's Not Looking — the comedy of the single-women statistics"
 metaDescription: "A light, good-humoured take on the data showing most single women over 40 aren't looking to date — and why that's a decision, not a crisis."
-author: "Tristan Coates"
+author: ""
 draft: false
 ---
 
-I did something brave this week: I read the statistics on single women, so that
-men everywhere wouldn't have to.
+Every so often a statistic arrives that quietly rearranges the furniture. Here is
+one of them: according to Pew Research, **71% of single women over 40 say they
+aren't looking to date right now.** Not "haven't met the right person." Not
+"playing hard to get." Simply: not looking. Among single men, **61%** are
+actively looking, against just **38%** of single women — one of the widest gaps
+in modern dating research.
 
-Here is the headline, and you may want to sit down for it. According to Pew
-Research, **71% of single women over 40 say they aren't looking to date right
-now.** Not "haven't met the right person." Not "playing hard to get." Simply:
-not looking. Meanwhile **61% of single men** are out there actively looking,
-against just **38% of single women.** Gentlemen, the arithmetic is not
-flattering, and I say that as one of you.
+For years a number like this got written up as a *problem* — a crisis, a worry, a
+demographic alarm bell, usually narrated in the tone of a nature documentary:
+*but who will they marry?* Lately it reads rather differently. Spend time with the
+data, or with the women it describes, and the tragedy stubbornly fails to
+materialise. The picture is less "left on the shelf" and more "chose the shelf,
+arranged it nicely, and poured a glass of wine."
 
-For years this sort of number got reported as a *problem* — a crisis, a worry, a
-demographic alarm bell. You could almost hear the concerned voiceover: *but who
-will they marry?* And then you actually meet one of these supposedly tragic
-women and she is… completely fine. Radiant, in fact. She's three chapters into a
-good book, she has a dinner reservation for one she is genuinely looking forward
-to, a dog that worships her, and a phone she checks entirely on her own schedule.
-
-> It turns out "not looking" was never a cry for help. It was a sentence,
+> "Not looking" was never a cry for help. Increasingly, it reads like a sentence
 > finished.
 
-The quiet comedy of it is that the statistics keep getting framed as something
-*happening to* women, when from where I'm standing it looks far more like a
-decision. A woman over 35 isn't lost. She's gathering her thoughts — and, having
-gathered them, has concluded that a calm Friday with a good red beats a mediocre
-Tuesday spent being told how a podcast works.
+Part of the comedy is in the framing. The statistics are routinely reported as
+something *happening to* women, when they look far more like a collective
+decision. A woman over 35 who isn't dating isn't necessarily lost; more often she
+has done the sums and concluded that a calm Friday with a good book beats an
+average Tuesday spent being explained to.
 
-None of this is a war, by the way. I'm not here to dunk on my own side — we're
-trying, mostly, bless us. It's just that somewhere along the line an awful lot of
-women quietly raised their standards for how an evening should feel, and the data
-is only now catching up to the mood.
+And the trend has a direction. The share of single women looking to date has been
+drifting down for years, and other surveys tend to find single women reporting
+more contentment with solo life than single men do — a gentle reversal of the old
+cliché about desperate spinsters and carefree bachelors.
 
-So if you're a man reading this and feeling slightly exposed: good news, the bar
-is not high. Be interesting. Be kind. Do the dishes before being asked. And if a
-woman tells you she's not looking — believe her the first time. It isn't a
-negotiation; it's a statistic.
+None of which amounts to a war between the sexes. It is closer to a shift in
+expectations: a lot of people have simply raised the bar for what an evening — or
+a relationship — needs to clear, and the numbers are only now catching up to the
+mood. The headline isn't that women have given up on men; it's that "quite happy
+as I am, thanks" has become one of the most popular answers on the survey.
 
-And if you're a woman over 35, a proud member of that cheerful 71%: carry on. The
-table for one is, I'm reliably informed, the best seat in the house.
+Which may be the real story the figures are telling. The table for one, it turns
+out, is not a consolation prize. It's a choice — and, by every available account,
+a rather good seat.
 
 ---
 

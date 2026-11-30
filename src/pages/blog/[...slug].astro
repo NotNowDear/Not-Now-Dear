@@ -34,7 +34,9 @@ const jsonLd = [
     image: new URL(data.featuredImage, SITE.url).href,
     datePublished: data.date.toISOString(),
     dateModified: (data.updated ?? data.date).toISOString(),
-    author: { '@type': 'Person', name: data.author },
+    author: data.author
+      ? { '@type': 'Person', name: data.author }
+      : { '@type': 'Organization', name: SITE.title },
     publisher: {
       '@type': 'Organization',
       name: SITE.title,
@@ -109,8 +111,8 @@ if (sch) {
         {data.categories[0] && <div class="eyebrow">{data.categories[0]}</div>}
         <h1>{data.title}</h1>
         <div class="article__meta">
-          <span>By {data.author}</span>
-          <span aria-hidden="true">·</span>
+          {data.author && <span>By {data.author}</span>}
+          {data.author && <span aria-hidden="true">·</span>}
           <time datetime={data.date.toISOString()}>{formatDate(data.date)}</time>
           <span aria-hidden="true">·</span>
           <span>{minutes} min read</span>
